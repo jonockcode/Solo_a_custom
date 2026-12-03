@@ -764,6 +764,13 @@ hr {
     font-weight: 800;
 }
 
+.gh-content-wide-form > .rnw-widget-container {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: min(100%, 900px);
+    min-width: 0;
+}
+
 .has-serif-font:not([class*=" gh-font-heading"]):not([class^="gh-font-heading"]):not([class*=" gh-font-body"]):not([class^="gh-font-body"]) .gh-content > :is([id], p, ul, ol) {
     font-family: var(--gh-font-body, var(--font-serif));
 }
