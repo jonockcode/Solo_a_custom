@@ -29,7 +29,8 @@ body {
     background-color: var(--background-color);
 }
 
-.gh-site :is(h1, h2, h3, h4, h5, h6, .gh-head-logo) {
+.gh-site :is(h1, h2, h3, h4, h5, h6, .gh-head-logo),
+#gh-head .gh-head-menu a {
     font-family: "owners-narrow", var(--gh-font-heading, var(--font-sans));
     font-style: italic;
     font-weight: 700;
