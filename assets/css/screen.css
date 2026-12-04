@@ -757,6 +757,34 @@ hr {
     min-width: 0;
 }
 
+.gh-content-wide-form > .rnw-widget-container #tamaro-widget.tamaro-widget,
+body:has(.gh-content-wide-form > .rnw-widget-container) > #tamaro-widget-overlay.tamaro-widget {
+    --tamaro-text-color: #273343;
+    --tamaro-placeholder-color: #475569;
+    --tamaro-label-color: var(--tamaro-placeholder-color);
+    --tamaro-border-color: #8390a0;
+    --tamaro-input-border-color: var(--tamaro-border-color);
+    --tamaro-checkable-color: var(--tamaro-border-color);
+    --tamaro-button-border-color: var(--tamaro-border-color);
+    --tamaro-input-font-weight: 500;
+    --tamaro-placeholder-font-weight: 500;
+    --tamaro-card-input-font-weight: 400;
+    --tamaro-card-placeholder-font-weight: 400;
+
+    /* Restore Tamaro's expected rem scale with Ghost's 62.5% root font size. */
+    zoom: 1.6;
+    font-weight: 400;
+}
+
+.gh-content-wide-form > .rnw-widget-container #tamaro-widget.tamaro-widget .form-block .label-block,
+.gh-content-wide-form > .rnw-widget-container #tamaro-widget.tamaro-widget .payment-amounts .amount.custom-amount .form-block label {
+    font-weight: 500;
+}
+
+.gh-content-wide-form > .rnw-widget-container #tamaro-widget.tamaro-widget .widget-block .widget-block-header .title .text {
+    font-weight: 600;
+}
+
 .has-serif-font:not([class*=" gh-font-heading"]):not([class^="gh-font-heading"]):not([class*=" gh-font-body"]):not([class^="gh-font-body"]) .gh-content > :is([id], p, ul, ol):not(:where(h1, h2, h3, h4, h5, h6)) {
     font-family: var(--gh-font-body, var(--font-serif));
 }
