@@ -753,8 +753,7 @@ hr {
 
 .gh-content-wide-form > .rnw-widget-container {
     grid-column: 1 / -1;
-    justify-self: center;
-    width: min(100%, 900px);
+    width: 100%;
     min-width: 0;
 }
 
