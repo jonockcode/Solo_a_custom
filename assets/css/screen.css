@@ -140,6 +140,10 @@ hr {
     bottom: 14.5px;
 }
 
+.gh-head-logo {
+    text-transform: uppercase;
+}
+
 .gh-head-logo img {
     max-height: 48px;
 }
