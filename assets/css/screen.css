@@ -29,7 +29,8 @@ body {
     background-color: var(--background-color);
 }
 
-.gh-site :is(h1, h2, h3, h4, h5, h6, .gh-head-logo) {
+.gh-site :is(h1, h2, h3, h4, h5, h6, .gh-head-logo),
+#gh-head .gh-head-menu a {
     font-family: "owners-narrow", var(--gh-font-heading, var(--font-sans));
     font-style: italic;
     font-weight: 700;
@@ -138,6 +139,10 @@ hr {
 
 .is-head-open .gh-burger::after {
     bottom: 14.5px;
+}
+
+.gh-head-logo {
+    text-transform: uppercase;
 }
 
 .gh-head-logo img {
